@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <Id>bugfixes</Id>
+    <RepoId>CometWorks/bugfixes</RepoId>
+    <FriendlyName>Bugfixes</FriendlyName>
+    <Author>CometWorks</Author>
+
+    <Tooltip>Fixes long-standing bugs may never be fixed in the game client</Tooltip>
+    <Description>See the README on GitHub</Description>
+
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+        <Directory>Shared</Directory>
+    </SourceDirectories>
+
+    <Commit>a58b842231d82c1da951ec3c2d1ffd12395fc51a</Commit>
+
+</PluginData>

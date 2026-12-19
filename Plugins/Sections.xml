@@ -25,8 +25,9 @@ Enjoy!
   
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
+    <Directory>Shared</Directory>
   </SourceDirectories>
 
-  <Commit>8e46290d8b1167b4b3b10f7e5b1c729feed9f2f9</Commit>
+  <Commit>2e5759159426dc6f156fae9405c3d1da7637e261</Commit>
 
 </PluginData>

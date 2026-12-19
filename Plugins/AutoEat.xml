@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>4c2b4115-2b5b-4acd-9512-9eed15714675</Id>
+  <RepoId>evanhawnsenn/AutoEat</RepoId>
+  <FriendlyName>AutoEat</FriendlyName>
+  <Author>Denis Martins</Author>
+  <Tooltip>Automatic food consumption from the engineer's personal inventory.</Tooltip>
+  <Description>AutoEat automatically consumes compatible food from the engineer's personal inventory. Configure hunger thresholds, food priority ordering, mouse-wheel scrolling, and a vertical position indicator in the character Terminal.</Description>
+  <Hidden>false</Hidden>
+  <Commit>42a24f9cb7009e4a6b86616efc5ecda0291b3d90</Commit>
+</PluginData>
+

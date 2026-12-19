@@ -6,12 +6,15 @@
   <FriendlyName>Better Terminal</FriendlyName>
   <Author>Viktor</Author>
 
-  <Tooltip>Terminal UI improvements: Group renaming, block filter, show default block names.</Tooltip>
+  <Tooltip>Terminal UI improvements: Enhanced Comms, group renaming, block filters and context menus.</Tooltip>
   <Description>Terminal UI improvements
+- Enhanced Comms: searchable conversations and player list, transcript search and optional local history
 - Group renaming
 - Block filter
 - Show default block names
 - Block context menus
+- Ship organizer: systematic block names, groups and cockpit toolbar, with revert
+- Contracts block: sort the list, required items shown as icons
 - Other QoL improvements
 
 Please see the full documentation on GitHub:
@@ -31,6 +34,6 @@ Enjoy!
     <Directory>ClientPlugin</Directory>
   </SourceDirectories>
 
-  <Commit>7b6432bfe6e6e9bb0de24e541ce2b8e472d677cb</Commit>
+  <Commit>2dcb514c51dcc23f5825f7f19bb1dd56cddeab60</Commit>
 
 </PluginData>
